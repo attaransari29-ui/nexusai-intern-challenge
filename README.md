@@ -58,18 +58,25 @@ python task1/message_handler.py
 ## Project Structure
 
 nexusai-intern-challenge
-
-task1 → AI message handler
-task2 → Database schema & repository
-task3 → Parallel API fetcher
-task4 → Escalation rule engine
-
-Additional files:
-
-ANSWERS.md → Design questions
-README.md → Project documentation
-requirements.txt → Python dependencies
-
+│
+├── task1
+│   ├── message_handler.py
+│   └── test_handler.py
+│
+├── task2
+│   ├── call_record_repository.py
+│   └── schema.sql
+│
+├── task3
+│   └── parallel_fetcher.py
+│
+├── task4
+│   ├── escalation_engine.py
+│   └── test_escalation.py
+│
+├── ANSWERS.md
+├── README.md
+└── requirements.txt
 
 # Installation
 
