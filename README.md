@@ -98,7 +98,7 @@ This task implements an **async function that processes a customer message using
 Run:
 
 ```
-python task1/ai_message_handler.py
+python task1/message_handler.py
 ```
 
 Features implemented:
@@ -124,7 +124,7 @@ Run the SQL schema in PostgreSQL:
 psql -U postgres -d telecom_ai -f task2/schema.sql
 ```
 
-The Python repository (`repository.py`) contains:
+The Python repository (`call_record_repository.py`) contains:
 
 * `save(call_data)`
 * `get_recent(phone, limit)`
