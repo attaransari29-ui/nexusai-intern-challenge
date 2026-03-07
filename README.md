@@ -1,6 +1,18 @@
 # NexusAI Intern Challenge
-This repository contains my solution for the **NexusAI Intern Challenge**.
-The project demonstrates **AI message handling, database schema design, async parallel data fetching, and an escalation decision engine**.
+This repository contains my solution for the NexusAI Backend Intern Technical Challenge.
+
+The project demonstrates:
+
+Async AI message handling
+
+Database schema design
+
+Parallel API fetching using asyncio
+
+Escalation rule engine with automated tests
+
+All tasks are implemented in Python with a clean modular structure.
+
 
 ## How to Run the Project
 
@@ -43,32 +55,21 @@ This demonstrates sequential vs parallel data fetching.
 python task1/message_handler.py
 ```
 
-# Project Structure
+## Project Structure
 
-```
 nexusai-intern-challenge
-│
-├── task1
-│   ├── message_handler.py
-│   └── test_handler.py
-│
-├── task2
-│   ├── call_record_repository.py
-│   └── schema.sql
-│
-├── task3
-│   └── parallel_fetcher.py
-│
-├── task4
-│   ├── escalation_engine.py
-│   └── test_escalation.py
-│
-├── ANSWERS.md
-├── README.md
-└── requirements.txt
-```
 
----
+task1 → AI message handler
+task2 → Database schema & repository
+task3 → Parallel API fetcher
+task4 → Escalation rule engine
+
+Additional files:
+
+ANSWERS.md → Design questions
+README.md → Project documentation
+requirements.txt → Python dependencies
+
 
 # Installation
 
