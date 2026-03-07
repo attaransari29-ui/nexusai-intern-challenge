@@ -190,7 +190,7 @@ The intent classifier reaches a high confidence level (for example ≥80%), or
 
 Certain strong keywords appear (like “cancel service”, “payment failed”, or “no internet”).
 
-This approach reduces latency because the system can prepare answers quickly while the customer is still talking, but it also avoids unnecessary database load caused by unstable partial transcripts. The tradeoff is slightly more system complexity, but it improves both speed and accuracy of responses.Paste your Q1 answer here
+This approach reduces latency because the system can prepare answers quickly while the customer is still talking, but it also avoids unnecessary database load caused by unstable partial transcripts. The tradeoff is slightly more system complexity, but it improves both speed and accuracy of responses.
 
 ### Q2: Our system auto-adds any resolution with CSAT ≥ 4 to the knowledge base. Describe two ways this could go wrong.
 
@@ -215,20 +215,17 @@ Third, the AI should check internal systems for existing tickets, outages, or pr
 
 Fourth, the system should escalate the case to a human agent immediately, since cancellation risk is high. The AI should summarize the situation for the agent, including:
 
-Customer without internet for 4 days
-
-Customer called support 3 times already
-
-Customer requesting cancellation
-
-Any previous tickets or outage data
+- Customer without internet for 4 days
+- Customer called support 3 times already
+- Customer requesting cancellation
+- Any previous tickets or outage data
 
 Finally, the AI should keep the customer engaged by saying something like:
 "I'm connecting you to a senior support specialist right now who can help resolve this or discuss your options."
 
 This ensures the customer feels heard while the human agent receives clear context to act quickly.
 
-### Q4: What is the single most important thing you would add to improve this system?
+## Task 4 — Escalation Decision Engine
 
 The most important improvement I would add to this system is an intelligent conversation memory system that tracks a customer's previous interactions across calls or chats.
 
