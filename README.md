@@ -1,4 +1,7 @@
 # NexusAI Intern Challenge
+This repository contains my solution for the **NexusAI Intern Challenge**.
+The project demonstrates **AI message handling, database schema design, async parallel data fetching, and an escalation decision engine**.
+
 ## How to Run the Project
 
 ### 1. Clone the repository
@@ -38,12 +41,7 @@ This demonstrates sequential vs parallel data fetching.
 
 ```
 python task1/message_handler.py
-```
 
-This repository contains my solution for the **NexusAI Intern Challenge**.
-The project demonstrates **AI message handling, database schema design, async parallel data fetching, and an escalation decision engine**.
-
----
 
 # Project Structure
 
