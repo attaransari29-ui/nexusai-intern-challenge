@@ -41,7 +41,7 @@ This demonstrates sequential vs parallel data fetching.
 
 ```
 python task1/message_handler.py
-
+```
 
 # Project Structure
 
