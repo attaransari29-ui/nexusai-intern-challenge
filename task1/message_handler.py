@@ -57,7 +57,7 @@ async def handle_message(customer_message: str, customer_id: str, channel: str) 
             error="Empty customer message"
         )
 
-    model = AsyncGroq(api_key=os.getenv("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"))
+    model = AsyncGroq(api_key=os.getenv("GROQ_API_KEY"))
 
     prompt = f"""
 Customer ID: {customer_id}
