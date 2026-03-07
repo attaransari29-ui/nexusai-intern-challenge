@@ -1,4 +1,44 @@
 # NexusAI Intern Challenge
+## How to Run the Project
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/attaransari29-ui/nexusai-intern-challenge.git
+cd nexusai-intern-challenge
+```
+
+### 2. Install dependencies
+
+```
+pip install -r requirements.txt
+```
+
+### 3. Run Task 4 tests
+
+```
+python -m pytest task4 -v
+```
+
+Expected output:
+
+```
+8 passed
+```
+
+### 4. Run async parallel fetcher (Task 3)
+
+```
+python task3/parallel_fetcher.py
+```
+
+This demonstrates sequential vs parallel data fetching.
+
+### 5. Run AI message handler (Task 1)
+
+```
+python task1/message_handler.py
+```
 
 This repository contains my solution for the **NexusAI Intern Challenge**.
 The project demonstrates **AI message handling, database schema design, async parallel data fetching, and an escalation decision engine**.
